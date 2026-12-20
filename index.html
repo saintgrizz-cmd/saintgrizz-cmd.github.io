@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PR Noise-Cut Review Sidebar — Review the code that matters</title>
+<meta name="description" content="Fold lockfiles, build artifacts, and formatting-only changes in GitHub PRs. Local risk badges and a BYOK AI review sidebar. No server, no upload.">
+<style>
+:root{--ink:#1f2328;--muted:#59636e;--line:#d8dee4;--bg:#fff;--soft:#f6f8fa;--accent:#0969da}
+*{box-sizing:border-box}
+body{font:17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;max-width:820px;margin:0 auto;padding:56px 22px 40px;color:var(--ink);background:var(--bg)}
+h1{font-size:44px;line-height:1.12;margin:0 0 14px}
+h2{font-size:25px;margin:42px 0 10px}
+h3{font-size:19px;margin:0 0 6px}
+p{margin:10px 0}
+.tagline{font-size:21px;color:var(--muted);margin:0 0 26px}
+.cta{display:inline-block;background:var(--ink);color:#fff;padding:13px 24px;border-radius:9px;text-decoration:none;font-weight:600}
+.cta-disabled{opacity:.55;cursor:not-allowed}
+.cta-note{color:var(--muted);font-size:14px;margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:20px 0}
+.card{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card p{color:var(--muted);margin:0}
+.price-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:20px 0}
+.price{border:1px solid var(--line);border-radius:14px;padding:22px}
+.price.pro{border-color:var(--ink);box-shadow:0 4px 18px rgba(31,35,40,.08)}
+.amount{font-size:32px;font-weight:700;margin:6px 0}
+.amount small{font-size:15px;font-weight:400;color:var(--muted)}
+ul{padding-left:22px}
+li{margin:7px 0}
+.muted{color:var(--muted)}
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+footer a{color:var(--accent);text-decoration:none;margin-right:18px}
+footer a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<h1>PR Noise-Cut Review Sidebar</h1>
+<p class="tagline"><strong>Review the code that matters.</strong> Lockfiles, build artifacts, and formatting-only changes fold away automatically in GitHub pull requests, so the real diff is what you see first.</p>
+
+<!-- TODO: when the Chrome Web Store listing is live, replace this span with
+     <a class="cta" href="CHROME_WEB_STORE_URL">Add to Chrome</a> -->
+<span class="cta cta-disabled" role="button" aria-disabled="true">Add to Chrome — coming soon</span>
+<p class="cta-note">Local-first · No account · No tracking</p>
+
+<h2>What it does</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Noise auto-fold</h3>
+    <p>Lockfiles, generated build output, and files where only formatting changed are classified and folded automatically on the PR “Files changed” page. One click brings any of them back.</p>
+  </div>
+  <div class="card">
+    <h3>Local risk badges</h3>
+    <p>Changes touching auth and permissions, database migrations, payments and billing, infrastructure and config, or possible hardcoded secrets are flagged with risk badges — computed locally in your browser, instantly.</p>
+  </div>
+  <div class="card">
+    <h3>BYOK AI sidebar</h3>
+    <p>The side panel extracts only the core diff and, with your own API key, generates a 3-line summary, a “read these files first” order, and a reviewer checklist. Works with OpenAI, Anthropic, Groq, or a local Ollama instance.</p>
+  </div>
+</div>
+
+<h2>Private by design</h2>
+<ul>
+  <li><strong>No server.</strong> Folding, classification, and risk badges run entirely in your browser. Your code is never uploaded to us — there is no “us” server to upload to.</li>
+  <li><strong>Your key, your code.</strong> AI reviews use your own API key (BYOK) and go directly from your browser to the provider you selected.</li>
+  <li><strong>Fewer tokens.</strong> Noise never reaches the model, so AI reviews cost less and focus on the changes that matter.</li>
+</ul>
+
+<h2>Pricing</h2>
+<div class="price-grid">
+  <div class="price">
+    <h3>Free</h3>
+    <p class="amount">$0</p>
+    <ul>
+      <li>Noise auto-fold &amp; file classification</li>
+      <li>Local risk badges</li>
+      <li>5 AI reviews per month</li>
+    </ul>
+  </div>
+  <div class="price pro">
+    <h3>Pro</h3>
+    <p class="amount">$14 <small>lifetime</small></p>
+    <p class="muted">or $5 / month</p>
+    <ul>
+      <li>Everything in Free</li>
+      <li><strong>Unlimited AI reviews</strong></li>
+      <li>Still your own API key — your code never passes through our servers</li>
+      <li>Token savings on every review, because noise is removed before the model sees the diff</li>
+    </ul>
+    <!-- TODO: Dodo checkout links exist but are inactive until Dodo approves the website.
+         When live, replace this span with:
+         <a class="cta" href="https://checkout.dodopayments.com/buy/pdt_0NuFj6Sxgi1Ur22zSBcKd?quantity=1">Get Pro — $14 lifetime</a>
+         (monthly: https://checkout.dodopayments.com/buy/pdt_0NuFjUf1STAqwpvtcabso?quantity=1) -->
+    <span class="cta cta-disabled" role="button" aria-disabled="true">Get Pro — coming soon</span>
+  </div>
+</div>
+<p class="muted">Payments are processed by Dodo Payments, our Merchant of Record. Prices are in USD; applicable taxes may be added at checkout. AI provider usage is billed separately by your chosen provider under your own API key.</p>
+
+<h2>Contact</h2>
+<p>Questions or support: <a href="mailto:saintgrizz@gmail.com">saintgrizz@gmail.com</a></p>
+
+<footer>
+  <a href="terms.html">Terms of Service</a>
+  <a href="refund.html">Refund Policy</a>
+  <a href="privacy.html">Privacy Policy</a>
+  <p>PR Noise-Cut is not affiliated with GitHub, Inc.</p>
+</footer>
+</body>
+</html>

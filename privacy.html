@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — PR Noise-Cut Review Sidebar</title>
+<meta name="description" content="PR Noise-Cut is local-first. We operate no server and collect no personal data.">
+<style>
+:root{--ink:#1f2328;--muted:#59636e;--line:#d8dee4;--accent:#0969da}
+*{box-sizing:border-box}
+body{font:17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;max-width:760px;margin:0 auto;padding:56px 22px 40px;color:var(--ink)}
+h1{font-size:36px;line-height:1.15;margin:0 0 8px}
+h2{font-size:22px;margin:34px 0 8px}
+.updated{color:var(--muted)}
+li{margin:8px 0}
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+footer a{color:var(--accent);text-decoration:none;margin-right:18px}
+footer a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<h1>Privacy Policy — PR Noise-Cut Review Sidebar</h1>
+<p class="updated">Last updated: December 17, 2026</p>
+
+<p>PR Noise-Cut is local-first. We operate no server and collect no personal data.</p>
+
+<h2>What stays on your device</h2>
+<p>Your API keys, license key, usage count, settings, and the most recent PR core-diff snapshot are stored only in <code>chrome.storage.local</code> in your browser.</p>
+
+<h2>What leaves your device</h2>
+<p>Only when you click “Generate review”, the core diff (noise removed) is sent directly from your browser to the AI provider you selected (OpenAI, Anthropic, Groq, or your local Ollama instance), authenticated with your own API key. We never see, proxy, or store it. Your use of those providers is governed by their own privacy policies and terms.</p>
+<p>When you enter a Pro license key, that key alone is sent to Dodo Payments to activate or validate it. No code, no diff, and no other data is included in that request.</p>
+
+<h2>No tracking</h2>
+<p>No analytics, no tracking, no ads, no remote code. The extension contains all of its code; nothing is fetched and executed remotely.</p>
+
+<h2>Permissions</h2>
+<ul>
+  <li><strong>storage</strong> — local settings, keys, and usage count.</li>
+  <li><strong>sidePanel</strong> — the review UI.</li>
+  <li><strong>activeTab / tabs</strong> — detect GitHub pull request pages.</li>
+  <li><strong>Host access to github.com</strong> — fold noise files and badge risky changes on PR pages.</li>
+  <li><strong>Host access to AI provider endpoints you choose</strong> — send the core diff for review when you ask for one.</li>
+  <li><strong>Host access to live.dodopayments.com</strong> — activate and validate your Pro license key with Dodo Payments.</li>
+</ul>
+
+<h2>Payments</h2>
+<p>Pro licenses are sold through Dodo Payments, our Merchant of Record. Payment details are handled by Dodo Payments under its own privacy policy; we do not receive or store your card details.</p>
+
+<h2>Data deletion</h2>
+<p>Removing the extension deletes all locally stored data.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:saintgrizz@gmail.com">saintgrizz@gmail.com</a></p>
+
+<footer>
+  <a href="terms.html">Terms of Service</a>
+  <a href="refund.html">Refund Policy</a>
+  <a href="privacy.html">Privacy Policy</a>
+  <p><a href="index.html">← PR Noise-Cut Review Sidebar</a></p>
+</footer>
+</body>
+</html>
