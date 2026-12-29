@@ -20,7 +20,7 @@ footer a:hover{text-decoration:underline}
 </head>
 <body>
 <h1>Privacy Policy — PR Noise-Cut Review Sidebar</h1>
-<p class="updated">Last updated: December 17, 2026</p>
+<p class="updated">Last updated: December 30, 2026</p>
 
 <p>PR Noise-Cut is local-first. We operate no server and collect no personal data.</p>
 
@@ -38,9 +38,8 @@ footer a:hover{text-decoration:underline}
 <ul>
   <li><strong>storage</strong> — local settings, keys, and usage count.</li>
   <li><strong>sidePanel</strong> — the review UI.</li>
-  <li><strong>activeTab / tabs</strong> — detect GitHub pull request pages.</li>
-  <li><strong>Host access to github.com</strong> — fold noise files and badge risky changes on PR pages.</li>
-  <li><strong>Host access to AI provider endpoints you choose</strong> — send the core diff for review when you ask for one.</li>
+  <li><strong>Content script on GitHub pull request pages</strong> — a content script declared for <code>github.com/*/*/pull/*/files*</code> folds noise files and adds risk badges on the PR “Files changed” page.</li>
+  <li><strong>Host access to AI provider endpoints you choose</strong> — send the core diff for review when you ask for one: api.openai.com, api.anthropic.com, api.groq.com, and localhost:11434 (optional local Ollama).</li>
   <li><strong>Host access to live.dodopayments.com</strong> — activate and validate your Pro license key with Dodo Payments.</li>
 </ul>
 
